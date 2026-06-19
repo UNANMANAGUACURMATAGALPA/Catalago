@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#e9ecef" />
+  <g fill="#6c757d" font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="50" y="70" width="300" height="160" rx="18" ry="18" fill="#dee2e6" />
+    <text x="200" y="150" font-size="24">Imagen</text>
+    <text x="200" y="185" font-size="18">no disponible</text>
+  </g>
+</svg>
