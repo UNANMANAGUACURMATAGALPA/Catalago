@@ -10,15 +10,15 @@ Proyecto estático en HTML y CSS con un catálogo de productos deportivos.
 
 ## Uso
 
-1. Abrir `catalago.html` en el navegador.
+1. Abrir `index.html` en el navegador.
 2. Para publicar en GitHub:
-   1. Inicializa Git: `git init`
-   2. Agrega archivos: `git add .`
-   3. Crea el primer commit: `git commit -m "Proyecto catálogo deportivo 2026"`
-   4. Crea el repositorio en GitHub y agrega remoto:
+   1. Crea un repositorio nuevo en GitHub.
+   2. Agrega el remoto local:
       - `git remote add origin https://github.com/<usuario>/<repositorio>.git`
-      - `git branch -M main`
+   3. Empuja el branch principal:
       - `git push -u origin main`
+
+> Si prefieres usar GitHub CLI, instala `gh` y ejecuta `gh repo create <usuario>/<repositorio> --public --source=. --push`.
 
 ## Notas
 
